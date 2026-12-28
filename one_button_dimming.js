@@ -4,7 +4,7 @@
  * Triple presses are ignored.
  *
  * @author  Sebastian Sole
- * @version 1.0.0
+ * @version 1.0.1
  */
 
 let CONFIG = {
@@ -18,7 +18,7 @@ let CONFIG = {
 
   // A button held longer than this starts dimming. A smaller value starts
   // dimming sooner, but a slow press is more likely to dim than toggle.
-  maxPressMs: 300,
+  maxPressMs: 500,
 
   enableDoublePressPreset: true, // false ignores double presses
   presetBrightness: 100,         // level set by a double press
